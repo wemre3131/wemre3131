@@ -95,7 +95,7 @@ cd Serenity-Youtube-Downloader && python downloader.py
 - Batch processing for entire playlists
 - Matches each track with yt-dlp, then converts via FFmpeg to high-quality 192 kbps MP3
 - Serenity Spa palette: gold, sage, and charcoal
-- Also available as a web app → **[serenity-downloader.vercel.app](https://serenity-downloader.vercel.app)**
+- Also availible as a Tutorial→ **[serenity-downloader.vercel.app](https://serenity-downloader.vercel.app)**
 
 ---
 
