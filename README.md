@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://kavasaki.xyz/banner-github.png" alt="wemre3131 banner" width="100%" />
+<img src="https://kavasaki.xyz/banner/github/banner-github.gif" alt="wemre3131 banner" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF0000&center=true&vCenter=true&width=700&lines=I+build+tools+I+actually+want+to+use.;Python+%C2%B7+C%23+%C2%B7+TypeScript;Downloaders%2C+Discord+mods%2C+Jellyfin+plugins." alt="Typing SVG" />
 
