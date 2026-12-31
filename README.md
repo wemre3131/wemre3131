@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1e2e,50:302b63,100:6c5ce7&height=200&section=header&text=wemre3131&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Self-taught%20dev%20%C2%B7%20small%20tools%2C%20dark%20UIs%2C%20shipped&descAlignY=58&descSize=18" width="100%" />
+<img src="https://kavasaki.xyz/banner-github.png" alt="wemre3131 banner" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8B7CF6&center=true&vCenter=true&width=700&lines=I+build+tools+I+actually+want+to+use.;Python+%C2%B7+C%23+%C2%B7+TypeScript;Downloaders%2C+Discord+mods%2C+Jellyfin+plugins.)](https://git.io/typing-svg)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF0000&center=true&vCenter=true&width=700&lines=I+build+tools+I+actually+want+to+use.;Python+%C2%B7+C%23+%C2%B7+TypeScript;Downloaders%2C+Discord+mods%2C+Jellyfin+plugins." alt="Typing SVG" />
 
 <a href="https://instagram.com/kkavasaki__"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 <a href="https://twitch.tv/rearvertz"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" /></a>
 <a href="https://paypal.me/kkavasaki"><img src="https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" /></a>
-<img src="https://komarev.com/ghpvc/?username=wemre3131&style=for-the-badge&color=6c5ce7&label=VISITORS" />
+<img src="https://komarev.com/ghpvc/?username=wemre3131&style=for-the-badge&color=FF0000&label=VISITORS" />
 
 </div>
 
@@ -29,7 +29,7 @@ Most of what I ship falls into three buckets: **media tooling**, **Discord**, an
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://github.com/wemre3131/DarknessClient)
 [![License](https://img.shields.io/badge/license-GPL--3.0--or--later-blue?style=flat-square)](https://github.com/wemre3131/DarknessClient/blob/main/LICENSE)
-![Plugins](https://img.shields.io/badge/plugins-380-6c5ce7?style=flat-square)
+![Plugins](https://img.shields.io/badge/plugins-380-FF0000?style=flat-square)
 
 A downstream fork of Equicord (itself a Vencord fork) that adds back the four Vencord plugins Equicord drops — `EditUsers`, `oneko`, `SpotifyControls`, `VencordToolbox` — and ships desktop, Equibop, browser extension, and userscript targets from one codebase.
 
@@ -69,7 +69,7 @@ A Jellyfin server plugin that shows what you're watching on Discord. It only nee
 > A sleek, dark-themed Python GUI for downloading YouTube videos — 4K/1080p/720p to MP4.
 
 [![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)](https://github.com/wemre3131/Serenity-Youtube-Downloader)
-[![CustomTkinter](https://img.shields.io/badge/UI-CustomTkinter-6c5ce7?style=flat-square)](https://github.com/wemre3131/Serenity-Youtube-Downloader)
+[![CustomTkinter](https://img.shields.io/badge/UI-CustomTkinter-FF0000?style=flat-square)](https://github.com/wemre3131/Serenity-Youtube-Downloader)
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/wemre3131/Serenity-Youtube-Downloader/blob/main/LICENSE)
 
 - Smart paste: pulls the video title and thumbnail the moment you drop a link
@@ -95,7 +95,7 @@ cd Serenity-Youtube-Downloader && python downloader.py
 - Batch processing for entire playlists
 - Matches each track with yt-dlp, then converts via FFmpeg to high-quality 192 kbps MP3
 - Serenity Spa palette: gold, sage, and charcoal
-- Also availible as a Tutorial→ **[serenity-downloader.vercel.app](https://serenity-downloader.vercel.app)**
+- Also available as a Tutorial→ **[serenity-downloader.vercel.app](https://serenity-downloader.vercel.app)**
 
 ---
 
@@ -122,10 +122,10 @@ cd Serenity-Youtube-Downloader && python downloader.py
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.shion.dev/api?username=wemre3131&theme=discord_old_blurple&hide_border=true&include_all_commits=true&count_private=false" />
-<img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=wemre3131&theme=discord_old_blurple&hide_border=true&include_all_commits=true&count_private=false&layout=compact" />
+<img height="170" src="https://github-readme-stats.shion.dev/api?username=wemre3131&hide_border=true&include_all_commits=true&count_private=false&title_color=FFFFFF&text_color=C8C8C8&icon_color=FF0000&bg_color=000000" />
+<img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=wemre3131&hide_border=true&layout=compact&title_color=FFFFFF&text_color=C8C8C8&icon_color=FF0000&bg_color=000000" />
 
-<img src="https://streak-stats.demolab.com/?user=wemre3131&theme=discord_old_blurple&hide_border=true" />
+<img src="https://streak-stats.demolab.com/?user=wemre3131&hide_border=true&border_radius=0&background=000000&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF0000&sideLabels=C8C8C8&dates=8A8A8A&fire=FF0000&ring=FF0000&stroke=262626" />
 
 </div>
 
@@ -143,6 +143,6 @@ If something I built saved you five minutes, you can buy me a coffee:
 
 ### *"Built it because nobody else would. Shipped it because I could."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6c5ce7,50:302b63,100:1e1e2e&height=100&section=footer" width="100%" />
+---
 
 </div>
